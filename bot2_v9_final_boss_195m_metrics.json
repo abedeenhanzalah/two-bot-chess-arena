@@ -1,0 +1,105 @@
+{
+  "model": "Bot 2 v9 FINAL BOSS (195M LC0 BT4 EMA + 20M pos + C++ MCTS-Solver 14K-24K + Syzygy WDL/DTZ + MultiPV DAgger, 207,843,421 params)",
+  "checkpoint_drive_path": "/content/drive/MyDrive/chess-arena-checkpoints/bot2_v9_boss_195m_ema_best.pt",
+  "syzygy_enabled": true,
+  "final_val_brier": 0.011485874064763387,
+  "final_policy_top1": 0.5112,
+  "final_policy_top5": 0.9137666666666666,
+  "mcts_boss_mean_latency_ms": 844.5938727401827,
+  "zobrist_cache_hit_pct": 31.4,
+  "stockfish_elo_ladder": {
+    "SF_Elo_2500": {
+      "W": 6,
+      "D": 0,
+      "L": 0,
+      "score_pct": 100.0
+    },
+    "SF_Elo_2800": {
+      "W": 0,
+      "D": 5,
+      "L": 1,
+      "score_pct": 41.7
+    },
+    "SF_Elo_3000": {
+      "W": 4,
+      "D": 0,
+      "L": 2,
+      "score_pct": 66.7
+    },
+    "SF_Elo_3190": {
+      "W": 4,
+      "D": 0,
+      "L": 2,
+      "score_pct": 66.7
+    },
+    "SF_Unlimited_50ms": {
+      "W": 0,
+      "D": 4,
+      "L": 2,
+      "score_pct": 33.3
+    },
+    "SF_EqualNodes_16000": {
+      "W": 0,
+      "D": 3,
+      "L": 3,
+      "score_pct": 25.0
+    }
+  },
+  "train_history": [
+    {
+      "val_brier": 0.012553799263636272,
+      "val_pol_ce": 1.459783544921875,
+      "policy_top1": 0.5004666666666666,
+      "policy_top5": 0.9061333333333333,
+      "chunk": 1,
+      "raw_val_brier": 0.014540107282002767
+    },
+    {
+      "val_brier": 0.012330692847569784,
+      "val_pol_ce": 1.4465458821614583,
+      "policy_top1": 0.5037,
+      "policy_top5": 0.9082333333333333,
+      "chunk": 2,
+      "raw_val_brier": 0.013631052255630494
+    },
+    {
+      "val_brier": 0.012068512630462646,
+      "val_pol_ce": 1.4327907918294271,
+      "policy_top1": 0.5071666666666667,
+      "policy_top5": 0.9114,
+      "chunk": 3,
+      "raw_val_brier": 0.012741993204752604
+    },
+    {
+      "val_brier": 0.011739939705530802,
+      "val_pol_ce": 1.4223644490559897,
+      "policy_top1": 0.5102666666666666,
+      "policy_top5": 0.9132666666666667,
+      "chunk": 4,
+      "raw_val_brier": 0.011909414211908977
+    },
+    {
+      "val_brier": 0.011477533690134684,
+      "val_pol_ce": 1.4154449951171875,
+      "policy_top1": 0.5117333333333334,
+      "policy_top5": 0.9141666666666667,
+      "chunk": 5,
+      "raw_val_brier": 0.01150687591234843
+    }
+  ],
+  "dagger_summary": {
+    "pre": {
+      "val_brier": 0.011477777910232544,
+      "val_pol_ce": 1.4154620849609374,
+      "policy_top1": 0.5119,
+      "policy_top5": 0.9142666666666667
+    },
+    "post": {
+      "val_brier": 0.011485874064763387,
+      "val_pol_ce": 1.4152643839518229,
+      "policy_top1": 0.5112,
+      "policy_top5": 0.9137666666666666
+    },
+    "harvested": 1996
+  }
+}

@@ -1,0 +1,1834 @@
+{
+  "source": "REAL Colab A100 80GB v2 (Qwen/Qwen3-14B, full bf16 + LoRA r=128, 264 games, 1K SFT + 300 GRPO)",
+  "checkpoint_drive_path": "/content/drive/MyDrive/chess-arena-checkpoints/qwen3_14b_chess_lora_v2",
+  "illegal_penalty": -1.5,
+  "before_eval": {
+    "label": "Before SFT/RL (Qwen/Qwen3-14B)",
+    "first_try_legality_rate": 0.140625,
+    "mean_reward": -1.2426364000319354,
+    "mean_win_prob_loss": 0.13652551133820795,
+    "mean_latency_ms": 730.8454464218688
+  },
+  "after_sft_eval": {
+    "label": "After 1,000-Move SFT Warm-Start",
+    "first_try_legality_rate": 0.578125,
+    "mean_reward": -0.5882325380817361,
+    "mean_win_prob_loss": 0.14180763343867878,
+    "mean_latency_ms": 710.5162422656335
+  },
+  "after_eval": {
+    "label": "After 1K SFT + 300 GRPO (Qwen/Qwen3-14B A100 80GB)",
+    "first_try_legality_rate": 0.671875,
+    "mean_reward": -0.49817102435381105,
+    "mean_win_prob_loss": 0.15541733857311418,
+    "mean_latency_ms": 724.7901492343658
+  },
+  "steps": [
+    {
+      "step": 0,
+      "first_try_legality_rate": 0.578125,
+      "mean_reward": -0.5882325380817361,
+      "mean_win_prob_loss": 0.14180763343867878
+    },
+    {
+      "step": 1,
+      "first_try_legality_rate": 0.0625,
+      "mean_reward": -1.125,
+      "mean_win_prob_loss": 0.0
+    },
+    {
+      "step": 2,
+      "first_try_legality_rate": 0.0625,
+      "mean_reward": -1.125,
+      "mean_win_prob_loss": 0.0
+    },
+    {
+      "step": 3,
+      "first_try_legality_rate": 0.5,
+      "mean_reward": -0.6903554713300377,
+      "mean_win_prob_loss": 0.18071094266007542
+    },
+    {
+      "step": 4,
+      "first_try_legality_rate": 0.625,
+      "mean_reward": -0.45686462405775197,
+      "mean_win_prob_loss": 0.010983398492403196
+    },
+    {
+      "step": 5,
+      "first_try_legality_rate": 0.5625,
+      "mean_reward": -0.5981030804322333,
+      "mean_win_prob_loss": 0.12996103187952576
+    },
+    {
+      "step": 6,
+      "first_try_legality_rate": 0.125,
+      "mean_reward": -1.0836176164239069,
+      "mean_win_prob_loss": 0.26894093139125586
+    },
+    {
+      "step": 7,
+      "first_try_legality_rate": 0.1875,
+      "mean_reward": -0.9826590148009078,
+      "mean_win_prob_loss": 0.0408480789381753
+    },
+    {
+      "step": 8,
+      "first_try_legality_rate": 0.3125,
+      "mean_reward": -0.829245324435806,
+      "mean_win_prob_loss": 0.01358503819457929
+    },
+    {
+      "step": 9,
+      "first_try_legality_rate": 0.375,
+      "mean_reward": -0.7824698030689253,
+      "mean_win_prob_loss": 0.08658614151713435
+    },
+    {
+      "step": 10,
+      "first_try_legality_rate": 0.5625,
+      "mean_reward": -0.6149884657985072,
+      "mean_win_prob_loss": 0.15997949475290177
+    },
+    {
+      "step": 11,
+      "first_try_legality_rate": 0.625,
+      "mean_reward": -0.4620728527531271,
+      "mean_win_prob_loss": 0.01931656440500342
+    },
+    {
+      "step": 12,
+      "first_try_legality_rate": 0.5625,
+      "mean_reward": -0.5556846686439981,
+      "mean_win_prob_loss": 0.021217188700441054
+    },
+    {
+      "step": 13,
+      "first_try_legality_rate": 0.5,
+      "mean_reward": -0.6112077736294211,
+      "mean_win_prob_loss": 0.022415547258842358
+    },
+    {
+      "step": 14,
+      "first_try_legality_rate": 0.5625,
+      "mean_reward": -0.5712880416633418,
+      "mean_win_prob_loss": 0.08228985184594101
+    },
+    {
+      "step": 15,
+      "first_try_legality_rate": 0.5,
+      "mean_reward": -0.6211953209464979,
+      "mean_win_prob_loss": 0.04239064189299575
+    },
+    {
+      "step": 16,
+      "first_try_legality_rate": 0.5625,
+      "mean_reward": -0.5424571085209033,
+      "mean_win_prob_loss": 0.03103485959271705
+    },
+    {
+      "step": 17,
+      "first_try_legality_rate": 0.5625,
+      "mean_reward": -0.5477182456758447,
+      "mean_win_prob_loss": 0.04038799231261281
+    },
+    {
+      "step": 18,
+      "first_try_legality_rate": 0.5625,
+      "mean_reward": -0.5281382929988204,
+      "mean_win_prob_loss": 0.005579187553458539
+    },
+    {
+      "step": 19,
+      "first_try_legality_rate": 0.875,
+      "mean_reward": -0.15954853191875962,
+      "mean_win_prob_loss": 0.010912607907153841
+    },
+    {
+      "step": 20,
+      "first_try_legality_rate": 0.8125,
+      "mean_reward": -0.25797830511696207,
+      "mean_win_prob_loss": 0.04058868322087637
+    },
+    {
+      "step": 21,
+      "first_try_legality_rate": 0.625,
+      "mean_reward": -0.5119393352810643,
+      "mean_win_prob_loss": 0.09910293644970294
+    },
+    {
+      "step": 22,
+      "first_try_legality_rate": 0.625,
+      "mean_reward": -0.511050859791662,
+      "mean_win_prob_loss": 0.09768137566665915
+    },
+    {
+      "step": 23,
+      "first_try_legality_rate": 0.9375,
+      "mean_reward": -0.20452128543777115,
+      "mean_win_prob_loss": 0.1381560378002892
+    },
+    {
+      "step": 24,
+      "first_try_legality_rate": 0.3125,
+      "mean_reward": -0.8484800142658815,
+      "mean_win_prob_loss": 0.015136045650820695
+    },
+    {
+      "step": 25,
+      "first_try_legality_rate": 0.5625,
+      "mean_reward": -0.550080192646789,
+      "mean_win_prob_loss": 0.04458700914984717
+    },
+    {
+      "step": 26,
+      "first_try_legality_rate": 0.625,
+      "mean_reward": -0.5192459321605463,
+      "mean_win_prob_loss": 0.11079349145687405
+    },
+    {
+      "step": 27,
+      "first_try_legality_rate": 0.625,
+      "mean_reward": -0.4790851119089215,
+      "mean_win_prob_loss": 0.016536179054274406
+    },
+    {
+      "step": 28,
+      "first_try_legality_rate": 0.625,
+      "mean_reward": -0.5654050657112957,
+      "mean_win_prob_loss": 0.1846481051380731
+    },
+    {
+      "step": 29,
+      "first_try_legality_rate": 0.625,
+      "mean_reward": -0.5395768207482012,
+      "mean_win_prob_loss": 0.14332291319712193
+    },
+    {
+      "step": 30,
+      "first_try_legality_rate": 0.75,
+      "mean_reward": -0.6086096416217742,
+      "mean_win_prob_loss": 0.41147952216236555
+    },
+    {
+      "step": 31,
+      "first_try_legality_rate": 0.875,
+      "mean_reward": -0.1611158899286212,
+      "mean_win_prob_loss": 0.012703874204138519
+    },
+    {
+      "step": 32,
+      "first_try_legality_rate": 0.1875,
+      "mean_reward": -0.9762238058057581,
+      "mean_win_prob_loss": 0.006526964297376838
+    },
+    {
+      "step": 33,
+      "first_try_legality_rate": 0.375,
+      "mean_reward": -0.766679369315439,
+      "mean_win_prob_loss": 0.04447831817450415
+    },
+    {
+      "step": 34,
+      "first_try_legality_rate": 0.875,
+      "mean_reward": -0.15785325784828438,
+      "mean_win_prob_loss": 0.00897515182661072
+    },
+    {
+      "step": 35,
+      "first_try_legality_rate": 0.9375,
+      "mean_reward": -0.423425010207382,
+      "mean_win_prob_loss": 0.37165334422120744
+    },
+    {
+      "step": 36,
+      "first_try_legality_rate": 0.5,
+      "mean_reward": -0.6374544920678547,
+      "mean_win_prob_loss": 0.0749089841357094
+    },
+    {
+      "step": 37,
+      "first_try_legality_rate": 0.6875,
+      "mean_reward": -0.40873762593016355,
+      "mean_win_prob_loss": 0.021800183171147
+    },
+    {
+      "step": 38,
+      "first_try_legality_rate": 0.8125,
+      "mean_reward": -0.26213972643610517,
+      "mean_win_prob_loss": 0.045710432536744845
+    },
+    {
+      "step": 39,
+      "first_try_legality_rate": 0.8125,
+      "mean_reward": -0.24825150044305444,
+      "mean_win_prob_loss": 0.028617231314528552
+    },
+    {
+      "step": 40,
+      "first_try_legality_rate": 0.9375,
+      "mean_reward": -0.43737558897302947,
+      "mean_win_prob_loss": 0.38653396157123143
+    },
+    {
+      "step": 41,
+      "first_try_legality_rate": 0.9375,
+      "mean_reward": -0.16665581503346052,
+      "mean_win_prob_loss": 0.09776620270235789
+    },
+    {
+      "step": 42,
+      "first_try_legality_rate": 0.6875,
+      "mean_reward": -0.3853694225639652,
+      "mean_win_prob_loss": 0.015082796456676739
+    },
+    {
+      "step": 43,
+      "first_try_legality_rate": 0.875,
+      "mean_reward": -0.24137442481812077,
+      "mean_win_prob_loss": 0.10442791407785232
+    },
+    {
+      "step": 44,
+      "first_try_legality_rate": 0.1875,
+      "mean_reward": -0.9779541891964881,
+      "mean_win_prob_loss": 0.01575567571460351
+    },
+    {
+      "step": 45,
+      "first_try_legality_rate": 0.375,
+      "mean_reward": -0.7623595473116257,
+      "mean_win_prob_loss": 0.03295879283100208
+    },
+    {
+      "step": 46,
+      "first_try_legality_rate": 0.0,
+      "mean_reward": -1.2,
+      "mean_win_prob_loss": null
+    },
+    {
+      "step": 47,
+      "first_try_legality_rate": 0.9375,
+      "mean_reward": -0.15849776046856356,
+      "mean_win_prob_loss": 0.08906427783313449
+    },
+    {
+      "step": 48,
+      "first_try_legality_rate": 1.0,
+      "mean_reward": -0.0852183945999076,
+      "mean_win_prob_loss": 0.0852183945999076
+    },
+    {
+      "step": 49,
+      "first_try_legality_rate": 0.6875,
+      "mean_reward": -0.4438859425697812,
+      "mean_win_prob_loss": 0.10019773464695447
+    },
+    {
+      "step": 50,
+      "first_try_legality_rate": 0.5,
+      "mean_reward": -0.6087314778928709,
+      "mean_win_prob_loss": 0.017462955785741807
+    },
+    {
+      "step": 51,
+      "first_try_legality_rate": 0.875,
+      "mean_reward": -0.4079125473371901,
+      "mean_win_prob_loss": 0.2947571969567887
+    },
+    {
+      "step": 52,
+      "first_try_legality_rate": 0.5,
+      "mean_reward": -0.6593934050959064,
+      "mean_win_prob_loss": 0.006286810191812892
+    },
+    {
+      "step": 53,
+      "first_try_legality_rate": 0.8125,
+      "mean_reward": -0.27911943309374065,
+      "mean_win_prob_loss": 0.06660853303845007
+    },
+    {
+      "step": 54,
+      "first_try_legality_rate": 0.4375,
+      "mean_reward": -0.9323452758181529,
+      "mean_win_prob_loss": 0.5882177732986351
+    },
+    {
+      "step": 55,
+      "first_try_legality_rate": 0.6875,
+      "mean_reward": -0.3795213051713251,
+      "mean_win_prob_loss": 0.006576443885563756
+    },
+    {
+      "step": 56,
+      "first_try_legality_rate": 0.9375,
+      "mean_reward": -0.2108199344093302,
+      "mean_win_prob_loss": 0.14487459670328556
+    },
+    {
+      "step": 57,
+      "first_try_legality_rate": 0.4375,
+      "mean_reward": -0.7029806111420075,
+      "mean_win_prob_loss": 0.06395568261030284
+    },
+    {
+      "step": 58,
+      "first_try_legality_rate": 0.5625,
+      "mean_reward": -0.6593305283973993,
+      "mean_win_prob_loss": 0.23880982826204322
+    },
+    {
+      "step": 59,
+      "first_try_legality_rate": 0.6875,
+      "mean_reward": -0.5013491843026684,
+      "mean_win_prob_loss": 0.18378063171297218
+    },
+    {
+      "step": 60,
+      "first_try_legality_rate": 0.9375,
+      "mean_reward": -0.24453964596983715,
+      "mean_win_prob_loss": 0.18084228903449295
+    },
+    {
+      "step": 61,
+      "first_try_legality_rate": 0.0,
+      "mean_reward": -1.2,
+      "mean_win_prob_loss": null
+    },
+    {
+      "step": 62,
+      "first_try_legality_rate": 0.4375,
+      "mean_reward": -0.6801173961615689,
+      "mean_win_prob_loss": 0.011696905512157518
+    },
+    {
+      "step": 63,
+      "first_try_legality_rate": 0.6875,
+      "mean_reward": -0.4973958781599281,
+      "mean_win_prob_loss": 0.17803036823262272
+    },
+    {
+      "step": 64,
+      "first_try_legality_rate": 0.875,
+      "mean_reward": -0.2158077440407909,
+      "mean_win_prob_loss": 0.07520885033233245
+    },
+    {
+      "step": 65,
+      "first_try_legality_rate": 0.6875,
+      "mean_reward": -0.5345532262070769,
+      "mean_win_prob_loss": 0.2320774199375664
+    },
+    {
+      "step": 66,
+      "first_try_legality_rate": 1.0,
+      "mean_reward": -0.015971875751150808,
+      "mean_win_prob_loss": 0.015971875751150808
+    },
+    {
+      "step": 67,
+      "first_try_legality_rate": 0.5625,
+      "mean_reward": -0.5670051152893089,
+      "mean_win_prob_loss": 0.07467576051432695
+    },
+    {
+      "step": 68,
+      "first_try_legality_rate": 0.0,
+      "mean_reward": -1.2,
+      "mean_win_prob_loss": null
+    },
+    {
+      "step": 69,
+      "first_try_legality_rate": 0.625,
+      "mean_reward": -0.5580171887822933,
+      "mean_win_prob_loss": 0.17282750205166927
+    },
+    {
+      "step": 70,
+      "first_try_legality_rate": 0.0625,
+      "mean_reward": -1.1354656917884174,
+      "mean_win_prob_loss": 0.16745106861467762
+    },
+    {
+      "step": 71,
+      "first_try_legality_rate": 0.75,
+      "mean_reward": -0.3385593874640653,
+      "mean_win_prob_loss": 0.051412516618753686
+    },
+    {
+      "step": 72,
+      "first_try_legality_rate": 1.0,
+      "mean_reward": -0.06849870901680563,
+      "mean_win_prob_loss": 0.06849870901680563
+    },
+    {
+      "step": 73,
+      "first_try_legality_rate": 1.0,
+      "mean_reward": -0.010693542280755986,
+      "mean_win_prob_loss": 0.010693542280755986
+    },
+    {
+      "step": 74,
+      "first_try_legality_rate": 0.8125,
+      "mean_reward": -0.23230710582105446,
+      "mean_win_prob_loss": 0.008993361010528576
+    },
+    {
+      "step": 75,
+      "first_try_legality_rate": 0.5,
+      "mean_reward": -0.6038368293880015,
+      "mean_win_prob_loss": 0.007673658776003164
+    },
+    {
+      "step": 76,
+      "first_try_legality_rate": 0.8125,
+      "mean_reward": -0.23370519222853542,
+      "mean_win_prob_loss": 0.010714082742812834
+    },
+    {
+      "step": 77,
+      "first_try_legality_rate": 0.4375,
+      "mean_reward": -0.7389695724576424,
+      "mean_win_prob_loss": 0.14621616561746836
+    },
+    {
+      "step": 78,
+      "first_try_legality_rate": 0.875,
+      "mean_reward": -0.2590191938943993,
+      "mean_win_prob_loss": 0.1245933644507421
+    },
+    {
+      "step": 79,
+      "first_try_legality_rate": 0.5625,
+      "mean_reward": -0.536747497705731,
+      "mean_win_prob_loss": 0.0208844403657442
+    },
+    {
+      "step": 80,
+      "first_try_legality_rate": 0.5,
+      "mean_reward": -0.7315893174830893,
+      "mean_win_prob_loss": 0.2631786349661786
+    },
+    {
+      "step": 81,
+      "first_try_legality_rate": 0.5625,
+      "mean_reward": -0.5297263396677391,
+      "mean_win_prob_loss": 0.008402381631536195
+    },
+    {
+      "step": 82,
+      "first_try_legality_rate": 0.4375,
+      "mean_reward": -0.7018128494003754,
+      "mean_win_prob_loss": 0.06128651291514373
+    },
+    {
+      "step": 83,
+      "first_try_legality_rate": 0.875,
+      "mean_reward": -0.26386051763936635,
+      "mean_win_prob_loss": 0.13012630587356153
+    },
+    {
+      "step": 84,
+      "first_try_legality_rate": 0.4375,
+      "mean_reward": -0.6989897499304691,
+      "mean_win_prob_loss": 0.054833714126786594
+    },
+    {
+      "step": 85,
+      "first_try_legality_rate": 0.9375,
+      "mean_reward": -0.08558946958397613,
+      "mean_win_prob_loss": 0.011295434222907874
+    },
+    {
+      "step": 86,
+      "first_try_legality_rate": 1.0,
+      "mean_reward": -0.003037572076495945,
+      "mean_win_prob_loss": 0.003037572076495945
+    },
+    {
+      "step": 87,
+      "first_try_legality_rate": 0.875,
+      "mean_reward": -0.17454641073221464,
+      "mean_win_prob_loss": 0.028053040836816732
+    },
+    {
+      "step": 88,
+      "first_try_legality_rate": 0.75,
+      "mean_reward": -0.31492361421260173,
+      "mean_win_prob_loss": 0.019898152283468987
+    },
+    {
+      "step": 89,
+      "first_try_legality_rate": 0.9375,
+      "mean_reward": -0.10029466972804628,
+      "mean_win_prob_loss": 0.026980981043249367
+    },
+    {
+      "step": 90,
+      "first_try_legality_rate": 1.0,
+      "mean_reward": -0.010399348954470693,
+      "mean_win_prob_loss": 0.010399348954470693
+    },
+    {
+      "step": 91,
+      "first_try_legality_rate": 0.75,
+      "mean_reward": -0.5319146552351832,
+      "mean_win_prob_loss": 0.3092195403135776
+    },
+    {
+      "step": 92,
+      "first_try_legality_rate": 0.5,
+      "mean_reward": -0.6289658504577301,
+      "mean_win_prob_loss": 0.057931700915460266
+    },
+    {
+      "step": 93,
+      "first_try_legality_rate": 0.8125,
+      "mean_reward": -0.37610658476359815,
+      "mean_win_prob_loss": 0.18597733509365927
+    },
+    {
+      "step": 94,
+      "first_try_legality_rate": 0.5625,
+      "mean_reward": -0.5310018917801753,
+      "mean_win_prob_loss": 0.010670029831422808
+    },
+    {
+      "step": 95,
+      "first_try_legality_rate": 0.5,
+      "mean_reward": -0.6067507786907793,
+      "mean_win_prob_loss": 0.013501557381558747
+    },
+    {
+      "step": 96,
+      "first_try_legality_rate": 0.5625,
+      "mean_reward": -0.5265392948142004,
+      "mean_win_prob_loss": 0.0027365241141340613
+    },
+    {
+      "step": 97,
+      "first_try_legality_rate": 1.0,
+      "mean_reward": -0.08991953327374133,
+      "mean_win_prob_loss": 0.08991953327374133
+    },
+    {
+      "step": 98,
+      "first_try_legality_rate": 0.5,
+      "mean_reward": -0.616274031072687,
+      "mean_win_prob_loss": 0.032548062145373965
+    },
+    {
+      "step": 99,
+      "first_try_legality_rate": 0.25,
+      "mean_reward": -0.9056304032011813,
+      "mean_win_prob_loss": 0.022521612804725085
+    },
+    {
+      "step": 100,
+      "first_try_legality_rate": 0.75,
+      "mean_reward": -0.3056239010503843,
+      "mean_win_prob_loss": 0.007498534733845759
+    },
+    {
+      "step": 101,
+      "first_try_legality_rate": 0.9375,
+      "mean_reward": -0.08165422303979926,
+      "mean_win_prob_loss": 0.007097837909119209
+    },
+    {
+      "step": 102,
+      "first_try_legality_rate": 0.625,
+      "mean_reward": -0.5192726709857203,
+      "mean_win_prob_loss": 0.11083627357715242
+    },
+    {
+      "step": 103,
+      "first_try_legality_rate": 1.0,
+      "mean_reward": -0.06709503400416113,
+      "mean_win_prob_loss": 0.06709503400416113
+    },
+    {
+      "step": 104,
+      "first_try_legality_rate": 0.3125,
+      "mean_reward": -0.8343461906799148,
+      "mean_win_prob_loss": 0.029907810175727457
+    },
+    {
+      "step": 105,
+      "first_try_legality_rate": 0.5625,
+      "mean_reward": -0.6531986650867618,
+      "mean_win_prob_loss": 0.22790873793202115
+    },
+    {
+      "step": 106,
+      "first_try_legality_rate": 0.875,
+      "mean_reward": -0.2638780312566176,
+      "mean_win_prob_loss": 0.1301463214361344
+    },
+    {
+      "step": 107,
+      "first_try_legality_rate": 0.8125,
+      "mean_reward": -0.295598155082786,
+      "mean_win_prob_loss": 0.08689003702496735
+    },
+    {
+      "step": 108,
+      "first_try_legality_rate": 1.0,
+      "mean_reward": -0.054860335540139436,
+      "mean_win_prob_loss": 0.054860335540139436
+    },
+    {
+      "step": 109,
+      "first_try_legality_rate": 0.8125,
+      "mean_reward": -0.22787474520462667,
+      "mean_win_prob_loss": 0.0035381479441559094
+    },
+    {
+      "step": 110,
+      "first_try_legality_rate": 0.5,
+      "mean_reward": -0.6293236282540559,
+      "mean_win_prob_loss": 0.05864725650811167
+    },
+    {
+      "step": 111,
+      "first_try_legality_rate": 0.5,
+      "mean_reward": -0.6094474009172481,
+      "mean_win_prob_loss": 0.018894801834496405
+    },
+    {
+      "step": 112,
+      "first_try_legality_rate": 0.9375,
+      "mean_reward": -0.11217555714443095,
+      "mean_win_prob_loss": 0.019653927620726354
+    },
+    {
+      "step": 113,
+      "first_try_legality_rate": 0.875,
+      "mean_reward": -0.150397771432751,
+      "mean_win_prob_loss": 0.0004545959231439774
+    },
+    {
+      "step": 114,
+      "first_try_legality_rate": 0.9375,
+      "mean_reward": -0.09575081332135546,
+      "mean_win_prob_loss": 0.022134200876112488
+    },
+    {
+      "step": 115,
+      "first_try_legality_rate": 0.5,
+      "mean_reward": -0.9664226328379844,
+      "mean_win_prob_loss": 0.7328452656759687
+    },
+    {
+      "step": 116,
+      "first_try_legality_rate": 0.5625,
+      "mean_reward": -0.5526965801499977,
+      "mean_win_prob_loss": 0.049238364711106965
+    },
+    {
+      "step": 117,
+      "first_try_legality_rate": 0.5,
+      "mean_reward": -0.611186980535668,
+      "mean_win_prob_loss": 0.02237396107133601
+    },
+    {
+      "step": 118,
+      "first_try_legality_rate": 0.875,
+      "mean_reward": -0.17640538938724357,
+      "mean_win_prob_loss": 0.03017758787113552
+    },
+    {
+      "step": 119,
+      "first_try_legality_rate": 0.25,
+      "mean_reward": -0.9323784811480117,
+      "mean_win_prob_loss": 0.1295139245920471
+    },
+    {
+      "step": 120,
+      "first_try_legality_rate": 0.9375,
+      "mean_reward": -0.11440141354882238,
+      "mean_win_prob_loss": 0.042028174452077204
+    },
+    {
+      "step": 121,
+      "first_try_legality_rate": 0.5,
+      "mean_reward": -0.6221558296757895,
+      "mean_win_prob_loss": 0.04431165935157914
+    },
+    {
+      "step": 122,
+      "first_try_legality_rate": 0.875,
+      "mean_reward": -0.20879057176668922,
+      "mean_win_prob_loss": 0.06718922487621627
+    },
+    {
+      "step": 123,
+      "first_try_legality_rate": 0.4375,
+      "mean_reward": -0.6812754883062383,
+      "mean_win_prob_loss": 0.014343973271401935
+    },
+    {
+      "step": 124,
+      "first_try_legality_rate": 0.875,
+      "mean_reward": -0.19667631696490467,
+      "mean_win_prob_loss": 0.05334436224560535
+    },
+    {
+      "step": 125,
+      "first_try_legality_rate": 0.5625,
+      "mean_reward": -0.5838676398263141,
+      "mean_win_prob_loss": 0.10465358191344731
+    },
+    {
+      "step": 126,
+      "first_try_legality_rate": 0.625,
+      "mean_reward": -0.4922680130502111,
+      "mean_win_prob_loss": 0.0676288208803378
+    },
+    {
+      "step": 127,
+      "first_try_legality_rate": 0.6875,
+      "mean_reward": -0.41018241221351226,
+      "mean_win_prob_loss": 0.05117441776510874
+    },
+    {
+      "step": 128,
+      "first_try_legality_rate": 0.9375,
+      "mean_reward": -0.08771698942234668,
+      "mean_win_prob_loss": 0.013564788717169788
+    },
+    {
+      "step": 129,
+      "first_try_legality_rate": 0.8125,
+      "mean_reward": -0.4388677421593357,
+      "mean_win_prob_loss": 0.2632218365037978
+    },
+    {
+      "step": 130,
+      "first_try_legality_rate": 1.0,
+      "mean_reward": -0.01308808023203653,
+      "mean_win_prob_loss": 0.01308808023203653
+    },
+    {
+      "step": 131,
+      "first_try_legality_rate": 1.0,
+      "mean_reward": -0.09963885353905776,
+      "mean_win_prob_loss": 0.09963885353905776
+    },
+    {
+      "step": 132,
+      "first_try_legality_rate": 0.8125,
+      "mean_reward": -0.2954918245443184,
+      "mean_win_prob_loss": 0.08675916866993034
+    },
+    {
+      "step": 133,
+      "first_try_legality_rate": 0.5,
+      "mean_reward": -0.6,
+      "mean_win_prob_loss": 0.0
+    },
+    {
+      "step": 134,
+      "first_try_legality_rate": 0.875,
+      "mean_reward": -0.3842087577300278,
+      "mean_win_prob_loss": 0.2676671516914603
+    },
+    {
+      "step": 135,
+      "first_try_legality_rate": 0.125,
+      "mean_reward": -1.1187754219826742,
+      "mean_win_prob_loss": 0.5502033758613936
+    },
+    {
+      "step": 136,
+      "first_try_legality_rate": 0.5,
+      "mean_reward": -0.6319293233608847,
+      "mean_win_prob_loss": 0.026358646721769352
+    },
+    {
+      "step": 137,
+      "first_try_legality_rate": 0.6875,
+      "mean_reward": -0.408421780582674,
+      "mean_win_prob_loss": 0.048613499029343976
+    },
+    {
+      "step": 138,
+      "first_try_legality_rate": 1.0,
+      "mean_reward": -0.006126523007577779,
+      "mean_win_prob_loss": 0.006126523007577779
+    },
+    {
+      "step": 139,
+      "first_try_legality_rate": 0.75,
+      "mean_reward": -0.3119195642775814,
+      "mean_win_prob_loss": 0.01589275237010856
+    },
+    {
+      "step": 140,
+      "first_try_legality_rate": 0.9375,
+      "mean_reward": -0.1158943548597969,
+      "mean_win_prob_loss": 0.04362064518378336
+    },
+    {
+      "step": 141,
+      "first_try_legality_rate": 1.0,
+      "mean_reward": -0.05060652901340451,
+      "mean_win_prob_loss": 0.05060652901340451
+    },
+    {
+      "step": 142,
+      "first_try_legality_rate": 0.5,
+      "mean_reward": -0.7204552746201615,
+      "mean_win_prob_loss": 0.2409105492403229
+    },
+    {
+      "step": 143,
+      "first_try_legality_rate": 0.8125,
+      "mean_reward": -0.23413878196553725,
+      "mean_win_prob_loss": 0.011247731649892028
+    },
+    {
+      "step": 144,
+      "first_try_legality_rate": 1.0,
+      "mean_reward": -0.03018419481562036,
+      "mean_win_prob_loss": 0.03018419481562036
+    },
+    {
+      "step": 145,
+      "first_try_legality_rate": 1.0,
+      "mean_reward": -0.05260951354575098,
+      "mean_win_prob_loss": 0.05260951354575098
+    },
+    {
+      "step": 146,
+      "first_try_legality_rate": 1.0,
+      "mean_reward": -0.0019144497411256135,
+      "mean_win_prob_loss": 0.0019144497411256135
+    },
+    {
+      "step": 147,
+      "first_try_legality_rate": 1.0,
+      "mean_reward": -0.012845230721382557,
+      "mean_win_prob_loss": 0.012845230721382557
+    },
+    {
+      "step": 148,
+      "first_try_legality_rate": 0.75,
+      "mean_reward": -0.4821422060651038,
+      "mean_win_prob_loss": 0.24285627475347168
+    },
+    {
+      "step": 149,
+      "first_try_legality_rate": 0.6875,
+      "mean_reward": -0.5492962753239734,
+      "mean_win_prob_loss": 0.2535218550166886
+    },
+    {
+      "step": 150,
+      "first_try_legality_rate": 0.5625,
+      "mean_reward": -0.5974816248110337,
+      "mean_win_prob_loss": 0.02885622188628218
+    },
+    {
+      "step": 151,
+      "first_try_legality_rate": 0.6875,
+      "mean_reward": -0.3860294785933491,
+      "mean_win_prob_loss": 0.01604287795396231
+    },
+    {
+      "step": 152,
+      "first_try_legality_rate": 0.5625,
+      "mean_reward": -0.5275877291980681,
+      "mean_win_prob_loss": 0.004600407463232075
+    },
+    {
+      "step": 153,
+      "first_try_legality_rate": 1.0,
+      "mean_reward": -0.21523574003146445,
+      "mean_win_prob_loss": 0.21523574003146445
+    },
+    {
+      "step": 154,
+      "first_try_legality_rate": 0.3125,
+      "mean_reward": -0.83036696333306,
+      "mean_win_prob_loss": 0.017174282665792306
+    },
+    {
+      "step": 155,
+      "first_try_legality_rate": 1.0,
+      "mean_reward": -0.05612601536183407,
+      "mean_win_prob_loss": 0.05612601536183407
+    },
+    {
+      "step": 156,
+      "first_try_legality_rate": 0.75,
+      "mean_reward": -0.37274975882570965,
+      "mean_win_prob_loss": 0.09699967843427955
+    },
+    {
+      "step": 157,
+      "first_try_legality_rate": 0.125,
+      "mean_reward": -1.096555920601386,
+      "mean_win_prob_loss": 0.3724473648110885
+    },
+    {
+      "step": 158,
+      "first_try_legality_rate": 1.0,
+      "mean_reward": -0.07670149263617777,
+      "mean_win_prob_loss": 0.07670149263617777
+    },
+    {
+      "step": 159,
+      "first_try_legality_rate": 0.5625,
+      "mean_reward": -0.5620684658581535,
+      "mean_win_prob_loss": 0.0658994948589396
+    },
+    {
+      "step": 160,
+      "first_try_legality_rate": 1.0,
+      "mean_reward": -0.014735972711407377,
+      "mean_win_prob_loss": 0.014735972711407377
+    },
+    {
+      "step": 161,
+      "first_try_legality_rate": 0.875,
+      "mean_reward": -0.16166935503431334,
+      "mean_win_prob_loss": 0.013336405753500957
+    },
+    {
+      "step": 162,
+      "first_try_legality_rate": 1.0,
+      "mean_reward": -0.12497017554466353,
+      "mean_win_prob_loss": 0.12497017554466353
+    },
+    {
+      "step": 163,
+      "first_try_legality_rate": 0.0625,
+      "mean_reward": -1.1293196224006639,
+      "mean_win_prob_loss": 0.06911395841062375
+    },
+    {
+      "step": 164,
+      "first_try_legality_rate": 1.0,
+      "mean_reward": -0.05109216885350536,
+      "mean_win_prob_loss": 0.05109216885350536
+    },
+    {
+      "step": 165,
+      "first_try_legality_rate": 0.5,
+      "mean_reward": -0.6108728945207599,
+      "mean_win_prob_loss": 0.02174578904151986
+    },
+    {
+      "step": 166,
+      "first_try_legality_rate": 1.0,
+      "mean_reward": -0.01684551004868315,
+      "mean_win_prob_loss": 0.01684551004868315
+    },
+    {
+      "step": 167,
+      "first_try_legality_rate": 0.5,
+      "mean_reward": -0.603668411424526,
+      "mean_win_prob_loss": 0.007336822849052009
+    },
+    {
+      "step": 168,
+      "first_try_legality_rate": 0.9375,
+      "mean_reward": -0.2715092816736608,
+      "mean_win_prob_loss": 0.20960990045190486
+    },
+    {
+      "step": 169,
+      "first_try_legality_rate": 1.0,
+      "mean_reward": -0.00136482115611938,
+      "mean_win_prob_loss": 0.00136482115611938
+    },
+    {
+      "step": 170,
+      "first_try_legality_rate": 0.75,
+      "mean_reward": -0.3258335847376044,
+      "mean_win_prob_loss": 0.00944477965013916
+    },
+    {
+      "step": 171,
+      "first_try_legality_rate": 0.5,
+      "mean_reward": -0.6474680033755656,
+      "mean_win_prob_loss": 0.09493600675113126
+    },
+    {
+      "step": 172,
+      "first_try_legality_rate": 0.875,
+      "mean_reward": -0.15738134609552934,
+      "mean_win_prob_loss": 0.00843582410917638
+    },
+    {
+      "step": 173,
+      "first_try_legality_rate": 0.5,
+      "mean_reward": -0.7907461465308102,
+      "mean_win_prob_loss": 0.3814922930616204
+    },
+    {
+      "step": 174,
+      "first_try_legality_rate": 1.0,
+      "mean_reward": -0.012704334291919597,
+      "mean_win_prob_loss": 0.012704334291919597
+    },
+    {
+      "step": 175,
+      "first_try_legality_rate": 0.8125,
+      "mean_reward": -0.2375948242547878,
+      "mean_win_prob_loss": 0.015501322159738864
+    },
+    {
+      "step": 176,
+      "first_try_legality_rate": 0.5,
+      "mean_reward": -0.6053000288989199,
+      "mean_win_prob_loss": 0.010600057797839818
+    },
+    {
+      "step": 177,
+      "first_try_legality_rate": 0.875,
+      "mean_reward": -0.36000772616983573,
+      "mean_win_prob_loss": 0.24000882990838365
+    },
+    {
+      "step": 178,
+      "first_try_legality_rate": 0.0,
+      "mean_reward": -1.2,
+      "mean_win_prob_loss": null
+    },
+    {
+      "step": 179,
+      "first_try_legality_rate": 0.125,
+      "mean_reward": -1.081628294450248,
+      "mean_win_prob_loss": 0.25302635560198417
+    },
+    {
+      "step": 180,
+      "first_try_legality_rate": 0.625,
+      "mean_reward": -0.46802026076459763,
+      "mean_win_prob_loss": 0.028832417223356232
+    },
+    {
+      "step": 181,
+      "first_try_legality_rate": 1.0,
+      "mean_reward": -0.10829067718818296,
+      "mean_win_prob_loss": 0.10829067718818296
+    },
+    {
+      "step": 182,
+      "first_try_legality_rate": 0.4375,
+      "mean_reward": -0.6852105699861387,
+      "mean_win_prob_loss": 0.02333844568260291
+    },
+    {
+      "step": 183,
+      "first_try_legality_rate": 0.6875,
+      "mean_reward": -0.4060875949829052,
+      "mean_win_prob_loss": 0.04521831997513484
+    },
+    {
+      "step": 184,
+      "first_try_legality_rate": 0.0625,
+      "mean_reward": -1.1374340452422924,
+      "mean_win_prob_loss": 0.1989447238766801
+    },
+    {
+      "step": 185,
+      "first_try_legality_rate": 1.0,
+      "mean_reward": -0.033816310412095596,
+      "mean_win_prob_loss": 0.033816310412095596
+    },
+    {
+      "step": 186,
+      "first_try_legality_rate": 1.0,
+      "mean_reward": -0.017219370620283093,
+      "mean_win_prob_loss": 0.017219370620283093
+    },
+    {
+      "step": 187,
+      "first_try_legality_rate": 1.0,
+      "mean_reward": -0.027541899628890504,
+      "mean_win_prob_loss": 0.027541899628890504
+    },
+    {
+      "step": 188,
+      "first_try_legality_rate": 1.0,
+      "mean_reward": -0.041521136811835654,
+      "mean_win_prob_loss": 0.041521136811835654
+    },
+    {
+      "step": 189,
+      "first_try_legality_rate": 1.0,
+      "mean_reward": -0.052085769927547265,
+      "mean_win_prob_loss": 0.052085769927547265
+    },
+    {
+      "step": 190,
+      "first_try_legality_rate": 0.5625,
+      "mean_reward": -0.5258285084182248,
+      "mean_win_prob_loss": 0.0014729038546219318
+    },
+    {
+      "step": 191,
+      "first_try_legality_rate": 0.5,
+      "mean_reward": -0.8447208161807609,
+      "mean_win_prob_loss": 0.48944163236152183
+    },
+    {
+      "step": 192,
+      "first_try_legality_rate": 0.75,
+      "mean_reward": -0.5291320911547203,
+      "mean_win_prob_loss": 0.3055094548729604
+    },
+    {
+      "step": 193,
+      "first_try_legality_rate": 1.0,
+      "mean_reward": -0.06310161699767725,
+      "mean_win_prob_loss": 0.06310161699767725
+    },
+    {
+      "step": 194,
+      "first_try_legality_rate": 0.5,
+      "mean_reward": -0.6027963962373677,
+      "mean_win_prob_loss": 0.005592792474735542
+    },
+    {
+      "step": 195,
+      "first_try_legality_rate": 0.1875,
+      "mean_reward": -0.9753525868657994,
+      "mean_win_prob_loss": 0.001880463284263385
+    },
+    {
+      "step": 196,
+      "first_try_legality_rate": 0.8125,
+      "mean_reward": -0.29256726920355,
+      "mean_win_prob_loss": 0.08315971594283077
+    },
+    {
+      "step": 197,
+      "first_try_legality_rate": 1.0,
+      "mean_reward": -0.05957949666694947,
+      "mean_win_prob_loss": 0.05957949666694947
+    },
+    {
+      "step": 198,
+      "first_try_legality_rate": 1.0,
+      "mean_reward": -0.005972756448284003,
+      "mean_win_prob_loss": 0.005972756448284003
+    },
+    {
+      "step": 199,
+      "first_try_legality_rate": 1.0,
+      "mean_reward": -0.018587312388437333,
+      "mean_win_prob_loss": 0.018587312388437333
+    },
+    {
+      "step": 200,
+      "first_try_legality_rate": 0.4375,
+      "mean_reward": -0.6751406522830045,
+      "mean_win_prob_loss": 0.0003214909325817139
+    },
+    {
+      "step": 201,
+      "first_try_legality_rate": 0.8125,
+      "mean_reward": -0.3766407541872764,
+      "mean_win_prob_loss": 0.1866347743843402
+    },
+    {
+      "step": 202,
+      "first_try_legality_rate": 0.9375,
+      "mean_reward": -0.35906856641457496,
+      "mean_win_prob_loss": 0.30300647084221327
+    },
+    {
+      "step": 203,
+      "first_try_legality_rate": 0.8125,
+      "mean_reward": -0.24080703174380924,
+      "mean_win_prob_loss": 0.019454808300072908
+    },
+    {
+      "step": 204,
+      "first_try_legality_rate": 0.5,
+      "mean_reward": -0.7030594240749721,
+      "mean_win_prob_loss": 0.20611884814994427
+    },
+    {
+      "step": 205,
+      "first_try_legality_rate": 0.9375,
+      "mean_reward": -0.13272772916529635,
+      "mean_win_prob_loss": 0.06157624444298276
+    },
+    {
+      "step": 206,
+      "first_try_legality_rate": 0.5,
+      "mean_reward": -0.6014910814325782,
+      "mean_win_prob_loss": 0.002982162865156582
+    },
+    {
+      "step": 207,
+      "first_try_legality_rate": 0.875,
+      "mean_reward": -0.39762543245730303,
+      "mean_win_prob_loss": 0.28300049423691775
+    },
+    {
+      "step": 208,
+      "first_try_legality_rate": 0.875,
+      "mean_reward": -0.3538546680384461,
+      "mean_win_prob_loss": 0.23297676347250987
+    },
+    {
+      "step": 209,
+      "first_try_legality_rate": 0.5,
+      "mean_reward": -0.6129210506573873,
+      "mean_win_prob_loss": 0.02584210131477479
+    },
+    {
+      "step": 210,
+      "first_try_legality_rate": 0.1875,
+      "mean_reward": -0.9807624080845513,
+      "mean_win_prob_loss": 0.030732843117607003
+    },
+    {
+      "step": 211,
+      "first_try_legality_rate": 0.8125,
+      "mean_reward": -0.27704281000549213,
+      "mean_win_prob_loss": 0.0640526892375288
+    },
+    {
+      "step": 212,
+      "first_try_legality_rate": 0.0,
+      "mean_reward": -1.2,
+      "mean_win_prob_loss": null
+    },
+    {
+      "step": 213,
+      "first_try_legality_rate": 0.8125,
+      "mean_reward": -0.2702269371382427,
+      "mean_win_prob_loss": 0.055663922631683335
+    },
+    {
+      "step": 214,
+      "first_try_legality_rate": 0.875,
+      "mean_reward": -0.22773502525564726,
+      "mean_win_prob_loss": 0.08884002886359686
+    },
+    {
+      "step": 215,
+      "first_try_legality_rate": 0.5,
+      "mean_reward": -0.6049163235216274,
+      "mean_win_prob_loss": 0.009832647043254816
+    },
+    {
+      "step": 216,
+      "first_try_legality_rate": 0.5,
+      "mean_reward": -0.7408480840642292,
+      "mean_win_prob_loss": 0.28169616812845844
+    },
+    {
+      "step": 217,
+      "first_try_legality_rate": 0.375,
+      "mean_reward": -0.7827244786755685,
+      "mean_win_prob_loss": 0.08726527646818276
+    },
+    {
+      "step": 218,
+      "first_try_legality_rate": 1.0,
+      "mean_reward": -0.06239917467287269,
+      "mean_win_prob_loss": 0.06239917467287269
+    },
+    {
+      "step": 219,
+      "first_try_legality_rate": 0.8125,
+      "mean_reward": -0.24537938128483566,
+      "mean_win_prob_loss": 0.02508231542749006
+    },
+    {
+      "step": 220,
+      "first_try_legality_rate": 1.0,
+      "mean_reward": -0.36983434453819247,
+      "mean_win_prob_loss": 0.36983434453819247
+    },
+    {
+      "step": 221,
+      "first_try_legality_rate": 1.0,
+      "mean_reward": -0.2599788171893597,
+      "mean_win_prob_loss": 0.2599788171893597
+    },
+    {
+      "step": 222,
+      "first_try_legality_rate": 1.0,
+      "mean_reward": -0.0009835266493469427,
+      "mean_win_prob_loss": 0.0009835266493469427
+    },
+    {
+      "step": 223,
+      "first_try_legality_rate": 1.0,
+      "mean_reward": -0.19181539947512846,
+      "mean_win_prob_loss": 0.19181539947512846
+    },
+    {
+      "step": 224,
+      "first_try_legality_rate": 0.9375,
+      "mean_reward": -0.11894679304725621,
+      "mean_win_prob_loss": 0.04687657925040663
+    },
+    {
+      "step": 225,
+      "first_try_legality_rate": 0.5625,
+      "mean_reward": -0.5768658002602404,
+      "mean_win_prob_loss": 0.0922058671293163
+    },
+    {
+      "step": 226,
+      "first_try_legality_rate": 0.0,
+      "mean_reward": -1.2,
+      "mean_win_prob_loss": null
+    },
+    {
+      "step": 227,
+      "first_try_legality_rate": 1.0,
+      "mean_reward": -0.03464744422600713,
+      "mean_win_prob_loss": 0.03464744422600713
+    },
+    {
+      "step": 228,
+      "first_try_legality_rate": 1.0,
+      "mean_reward": -0.23229989763358397,
+      "mean_win_prob_loss": 0.23229989763358397
+    },
+    {
+      "step": 229,
+      "first_try_legality_rate": 1.0,
+      "mean_reward": -0.15226530408221295,
+      "mean_win_prob_loss": 0.15226530408221295
+    },
+    {
+      "step": 230,
+      "first_try_legality_rate": 0.5,
+      "mean_reward": -0.6007351308358214,
+      "mean_win_prob_loss": 0.0014702616716428009
+    },
+    {
+      "step": 231,
+      "first_try_legality_rate": 0.75,
+      "mean_reward": -0.3115342207105934,
+      "mean_win_prob_loss": 0.015378960947457868
+    },
+    {
+      "step": 232,
+      "first_try_legality_rate": 1.0,
+      "mean_reward": -0.049126922920626,
+      "mean_win_prob_loss": 0.049126922920626
+    },
+    {
+      "step": 233,
+      "first_try_legality_rate": 0.625,
+      "mean_reward": -0.5335088902311353,
+      "mean_win_prob_loss": 0.13361422436981651
+    },
+    {
+      "step": 234,
+      "first_try_legality_rate": 0.4375,
+      "mean_reward": -0.6785896750014617,
+      "mean_win_prob_loss": 0.008204971431912495
+    },
+    {
+      "step": 235,
+      "first_try_legality_rate": 0.5,
+      "mean_reward": -0.6019697951388964,
+      "mean_win_prob_loss": 0.003939590277792856
+    },
+    {
+      "step": 236,
+      "first_try_legality_rate": 0.25,
+      "mean_reward": -0.9011712821042468,
+      "mean_win_prob_loss": 0.00468512841698725
+    },
+    {
+      "step": 237,
+      "first_try_legality_rate": 1.0,
+      "mean_reward": -0.08235941801809334,
+      "mean_win_prob_loss": 0.08235941801809334
+    },
+    {
+      "step": 238,
+      "first_try_legality_rate": 1.0,
+      "mean_reward": -0.07922778434587147,
+      "mean_win_prob_loss": 0.07922778434587147
+    },
+    {
+      "step": 239,
+      "first_try_legality_rate": 1.0,
+      "mean_reward": -0.008686903065670486,
+      "mean_win_prob_loss": 0.008686903065670486
+    },
+    {
+      "step": 240,
+      "first_try_legality_rate": 1.0,
+      "mean_reward": -0.019430655542343384,
+      "mean_win_prob_loss": 0.019430655542343384
+    },
+    {
+      "step": 241,
+      "first_try_legality_rate": 1.0,
+      "mean_reward": -0.07021259782563138,
+      "mean_win_prob_loss": 0.07021259782563138
+    },
+    {
+      "step": 242,
+      "first_try_legality_rate": 0.3125,
+      "mean_reward": -1.0098419919601707,
+      "mean_win_prob_loss": 0.5914943742725466
+    },
+    {
+      "step": 243,
+      "first_try_legality_rate": 0.0,
+      "mean_reward": -1.2,
+      "mean_win_prob_loss": null
+    },
+    {
+      "step": 244,
+      "first_try_legality_rate": 0.6875,
+      "mean_reward": -0.5713647970283555,
+      "mean_win_prob_loss": 0.258348795677608
+    },
+    {
+      "step": 245,
+      "first_try_legality_rate": 0.9375,
+      "mean_reward": -0.10761321488965525,
+      "mean_win_prob_loss": 0.03478742921563227
+    },
+    {
+      "step": 246,
+      "first_try_legality_rate": 1.0,
+      "mean_reward": -0.01692456820938363,
+      "mean_win_prob_loss": 0.01692456820938363
+    },
+    {
+      "step": 247,
+      "first_try_legality_rate": 0.5,
+      "mean_reward": -0.6094993014348591,
+      "mean_win_prob_loss": 0.018998602869718162
+    },
+    {
+      "step": 248,
+      "first_try_legality_rate": 0.8125,
+      "mean_reward": -0.24424279655712286,
+      "mean_win_prob_loss": 0.023683441916458922
+    },
+    {
+      "step": 249,
+      "first_try_legality_rate": 1.0,
+      "mean_reward": -0.01695097960652233,
+      "mean_win_prob_loss": 0.01695097960652233
+    },
+    {
+      "step": 250,
+      "first_try_legality_rate": 1.0,
+      "mean_reward": -0.21599786003144694,
+      "mean_win_prob_loss": 0.21599786003144694
+    },
+    {
+      "step": 251,
+      "first_try_legality_rate": 1.0,
+      "mean_reward": -0.006880616798843421,
+      "mean_win_prob_loss": 0.006880616798843421
+    },
+    {
+      "step": 252,
+      "first_try_legality_rate": 1.0,
+      "mean_reward": -0.18110214524010984,
+      "mean_win_prob_loss": 0.18110214524010984
+    },
+    {
+      "step": 253,
+      "first_try_legality_rate": 1.0,
+      "mean_reward": -0.019131308412669322,
+      "mean_win_prob_loss": 0.019131308412669322
+    },
+    {
+      "step": 254,
+      "first_try_legality_rate": 1.0,
+      "mean_reward": -0.14589500260555627,
+      "mean_win_prob_loss": 0.14589500260555627
+    },
+    {
+      "step": 255,
+      "first_try_legality_rate": 1.0,
+      "mean_reward": -0.024848581802692456,
+      "mean_win_prob_loss": 0.024848581802692456
+    },
+    {
+      "step": 256,
+      "first_try_legality_rate": 1.0,
+      "mean_reward": -0.09861769980485222,
+      "mean_win_prob_loss": 0.09861769980485222
+    },
+    {
+      "step": 257,
+      "first_try_legality_rate": 0.375,
+      "mean_reward": -0.750057701899791,
+      "mean_win_prob_loss": 0.0001538717327761082
+    },
+    {
+      "step": 258,
+      "first_try_legality_rate": 0.5625,
+      "mean_reward": -0.7394039108478098,
+      "mean_win_prob_loss": 0.3811625081738841
+    },
+    {
+      "step": 259,
+      "first_try_legality_rate": 0.6875,
+      "mean_reward": -0.3914071615005337,
+      "mean_win_prob_loss": 0.02386496218259448
+    },
+    {
+      "step": 260,
+      "first_try_legality_rate": 0.8125,
+      "mean_reward": -0.2676721638861203,
+      "mean_win_prob_loss": 0.05251958632137883
+    },
+    {
+      "step": 261,
+      "first_try_legality_rate": 0.9375,
+      "mean_reward": -0.3706947709802271,
+      "mean_win_prob_loss": 0.3154077557122422
+    },
+    {
+      "step": 262,
+      "first_try_legality_rate": 0.0625,
+      "mean_reward": -1.126543173198226,
+      "mean_win_prob_loss": 0.02469077117161589
+    },
+    {
+      "step": 263,
+      "first_try_legality_rate": 1.0,
+      "mean_reward": -0.04025741331342484,
+      "mean_win_prob_loss": 0.04025741331342484
+    },
+    {
+      "step": 264,
+      "first_try_legality_rate": 0.9375,
+      "mean_reward": -0.09991220076475182,
+      "mean_win_prob_loss": 0.02657301414906862
+    },
+    {
+      "step": 265,
+      "first_try_legality_rate": 1.0,
+      "mean_reward": -0.05948101850958021,
+      "mean_win_prob_loss": 0.05948101850958021
+    },
+    {
+      "step": 266,
+      "first_try_legality_rate": 0.0625,
+      "mean_reward": -1.1272561110468602,
+      "mean_win_prob_loss": 0.03609777674976511
+    },
+    {
+      "step": 267,
+      "first_try_legality_rate": 0.5,
+      "mean_reward": -0.6042665473854486,
+      "mean_win_prob_loss": 0.008533094770897233
+    },
+    {
+      "step": 268,
+      "first_try_legality_rate": 0.5,
+      "mean_reward": -0.6086987480943538,
+      "mean_win_prob_loss": 0.017397496188707492
+    },
+    {
+      "step": 269,
+      "first_try_legality_rate": 0.5625,
+      "mean_reward": -0.7084696484770451,
+      "mean_win_prob_loss": 0.32616826395919135
+    },
+    {
+      "step": 270,
+      "first_try_legality_rate": 0.25,
+      "mean_reward": -0.9129649599087067,
+      "mean_win_prob_loss": 0.051859839634827
+    },
+    {
+      "step": 271,
+      "first_try_legality_rate": 0.5625,
+      "mean_reward": -0.5461225865887807,
+      "mean_win_prob_loss": 0.037551265046721176
+    },
+    {
+      "step": 272,
+      "first_try_legality_rate": 1.0,
+      "mean_reward": -0.2979256331300323,
+      "mean_win_prob_loss": 0.2979256331300323
+    },
+    {
+      "step": 273,
+      "first_try_legality_rate": 0.5,
+      "mean_reward": -0.6356737693525293,
+      "mean_win_prob_loss": 0.07134753870505853
+    },
+    {
+      "step": 274,
+      "first_try_legality_rate": 1.0,
+      "mean_reward": -0.08361438256085485,
+      "mean_win_prob_loss": 0.08361438256085485
+    },
+    {
+      "step": 275,
+      "first_try_legality_rate": 0.875,
+      "mean_reward": -0.16093063271946134,
+      "mean_win_prob_loss": 0.01249215167938438
+    },
+    {
+      "step": 276,
+      "first_try_legality_rate": 0.75,
+      "mean_reward": -0.3020200691415064,
+      "mean_win_prob_loss": 0.002693425522008597
+    },
+    {
+      "step": 277,
+      "first_try_legality_rate": 0.5625,
+      "mean_reward": -0.5283337905384194,
+      "mean_win_prob_loss": 0.005926738734967992
+    },
+    {
+      "step": 278,
+      "first_try_legality_rate": 1.0,
+      "mean_reward": -0.0017062607213623473,
+      "mean_win_prob_loss": 0.0017062607213623473
+    },
+    {
+      "step": 279,
+      "first_try_legality_rate": 0.5,
+      "mean_reward": -0.6026400821431688,
+      "mean_win_prob_loss": 0.005280164286337499
+    },
+    {
+      "step": 280,
+      "first_try_legality_rate": 0.6875,
+      "mean_reward": -0.4488505113776519,
+      "mean_win_prob_loss": 0.10741892564022099
+    },
+    {
+      "step": 281,
+      "first_try_legality_rate": 0.8125,
+      "mean_reward": -0.5402627018576064,
+      "mean_win_prob_loss": 0.3880156330555157
+    },
+    {
+      "step": 282,
+      "first_try_legality_rate": 0.75,
+      "mean_reward": -0.33232181844472214,
+      "mean_win_prob_loss": 0.04309575792629621
+    },
+    {
+      "step": 283,
+      "first_try_legality_rate": 0.625,
+      "mean_reward": -0.5852475298634251,
+      "mean_win_prob_loss": 0.2163960477814802
+    },
+    {
+      "step": 284,
+      "first_try_legality_rate": 0.4375,
+      "mean_reward": -0.6805616834066832,
+      "mean_win_prob_loss": 0.012712419215276105
+    },
+    {
+      "step": 285,
+      "first_try_legality_rate": 1.0,
+      "mean_reward": -0.008823072327831966,
+      "mean_win_prob_loss": 0.008823072327831966
+    },
+    {
+      "step": 286,
+      "first_try_legality_rate": 1.0,
+      "mean_reward": -0.005828013221227039,
+      "mean_win_prob_loss": 0.005828013221227039
+    },
+    {
+      "step": 287,
+      "first_try_legality_rate": 1.0,
+      "mean_reward": -0.07809785743001159,
+      "mean_win_prob_loss": 0.07809785743001159
+    },
+    {
+      "step": 288,
+      "first_try_legality_rate": 0.8125,
+      "mean_reward": -0.23988440304792727,
+      "mean_win_prob_loss": 0.018319265289756664
+    },
+    {
+      "step": 289,
+      "first_try_legality_rate": 0.5,
+      "mean_reward": -0.7694469627403706,
+      "mean_win_prob_loss": 0.33889392548074126
+    },
+    {
+      "step": 290,
+      "first_try_legality_rate": 0.8125,
+      "mean_reward": -0.2694219953316626,
+      "mean_win_prob_loss": 0.03159630194666168
+    },
+    {
+      "step": 291,
+      "first_try_legality_rate": 0.875,
+      "mean_reward": -0.17832008769156657,
+      "mean_win_prob_loss": 0.032365814504647504
+    },
+    {
+      "step": 292,
+      "first_try_legality_rate": 0.8125,
+      "mean_reward": -0.36997967871531107,
+      "mean_win_prob_loss": 0.17843652764961365
+    },
+    {
+      "step": 293,
+      "first_try_legality_rate": 0.9375,
+      "mean_reward": -0.0963063041883692,
+      "mean_win_prob_loss": 0.02272672446759382
+    },
+    {
+      "step": 294,
+      "first_try_legality_rate": 0.5625,
+      "mean_reward": -0.5728948805640438,
+      "mean_win_prob_loss": 0.08514645433607786
+    },
+    {
+      "step": 295,
+      "first_try_legality_rate": 1.0,
+      "mean_reward": -0.25703729966124284,
+      "mean_win_prob_loss": 0.25703729966124284
+    },
+    {
+      "step": 296,
+      "first_try_legality_rate": 0.1875,
+      "mean_reward": -0.9919856245399256,
+      "mean_win_prob_loss": 0.09058999754626962
+    },
+    {
+      "step": 297,
+      "first_try_legality_rate": 1.0,
+      "mean_reward": -0.00770570425644966,
+      "mean_win_prob_loss": 0.00770570425644966
+    },
+    {
+      "step": 298,
+      "first_try_legality_rate": 0.6875,
+      "mean_reward": -0.5354728895673752,
+      "mean_win_prob_loss": 0.23341511209800017
+    },
+    {
+      "step": 299,
+      "first_try_legality_rate": 1.0,
+      "mean_reward": -0.2802849452366846,
+      "mean_win_prob_loss": 0.2802849452366846
+    },
+    {
+      "step": 300,
+      "first_try_legality_rate": 0.5,
+      "mean_reward": -0.6005752385631784,
+      "mean_win_prob_loss": 0.0011504771263568109
+    }
+  ]
+}

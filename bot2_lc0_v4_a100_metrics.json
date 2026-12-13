@@ -1,0 +1,62 @@
+{
+  "model": "LC0ChessTransformer v4 (103.5M, +4M New Data + SF2500 DAgger + Pro MCTS 2400 sims)",
+  "checkpoint_drive_path": "/content/drive/MyDrive/chess-arena-checkpoints/bot2_lc0_v4_a100_best.pt",
+  "dagger_harvested_blunders": 256,
+  "final_val_brier": 0.009438308887183666,
+  "final_policy_top1": 0.27045,
+  "final_policy_top5": 0.797075,
+  "mcts_2400_mean_latency_ms": 1632.2798323682302,
+  "zobrist_cache_hit_pct": 23.4,
+  "stockfish_elo_ladder": {
+    "SF_Elo_1900": {
+      "W": 6,
+      "D": 0,
+      "L": 0,
+      "score_pct": 100.0
+    },
+    "SF_Elo_2200": {
+      "W": 5,
+      "D": 0,
+      "L": 1,
+      "score_pct": 83.3
+    },
+    "SF_Elo_2500": {
+      "W": 4,
+      "D": 2,
+      "L": 0,
+      "score_pct": 83.3
+    },
+    "SF_Elo_2700": {
+      "W": 0,
+      "D": 5,
+      "L": 1,
+      "score_pct": 41.7
+    }
+  },
+  "resume_history": [
+    {
+      "val_brier": 0.009718548506498337,
+      "val_pol_ce": 2.128908221435547,
+      "policy_top1": 0.28055,
+      "policy_top5": 0.7942,
+      "combined": 0.04165217182803154,
+      "epoch": 1
+    },
+    {
+      "val_brier": 0.00909252930432558,
+      "val_pol_ce": 2.1093204772949217,
+      "policy_top1": 0.27485,
+      "policy_top5": 0.8086,
+      "combined": 0.04073233646374941,
+      "epoch": 2
+    },
+    {
+      "val_brier": 0.008990059606730938,
+      "val_pol_ce": 2.156651452636719,
+      "policy_top1": 0.268775,
+      "policy_top5": 0.810525,
+      "combined": 0.04133983139628172,
+      "epoch": 3
+    }
+  ]
+}

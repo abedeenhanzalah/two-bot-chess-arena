@@ -1,0 +1,27 @@
+# Python environments & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Compiled binaries (rebuild cleanly from chess_fast_v9.cpp)
+*.dll
+*.so
+*.dylib
+*.o
+*.exe
+
+# Large model checkpoints & datasets (final weights hosted on GitHub Releases!)
+*.pt
+*.pth
+*.safetensors
+*.npy
+*.npz
+*.rtbw
+*.rtbz
+syzygy/
+/tmp/
+
+# Keep small starter weights if desired? Exclude large weights, track code/notebooks/metrics/dashboard.
+!decision_bot_weights.npz
