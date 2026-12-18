@@ -1,14 +1,15 @@
-// chess_fast_v9.cpp — FINAL BOSS C++17 Engine for Bot 2 v9 (195M LC0 BT4)
-// Upgrades over v8:
-//   1. MCTS-Solver (Proven Win/Loss/Draw exact propagation + Mate-in-1 & Mate-in-2 root solver!)
-//   2. Policy Temperature (LC0-style softening of supervised priors so sharp sacrifices get explored!)
-//   3. Adaptive Search Budget (extra sims up to max_sims on close/tactical root battles, early stop on clear moves!)
-//   4. Zero-Copy PyArrow Buffer Parser (cf_parse_eval_arrow & cf_parse_puzzle_arrow — ZERO Python strings, ZERO GIL, built-in C++ dedup!)
+// chess_fast_v9.cpp
+// C++17 bitboard move generator, MCTS-Solver, and PyArrow buffer parser for the v9 LC0-BT4 engine.
+// Features:
+//   - Bitboard move generation and Zobrist hashing (verified against CPW perft positions)
+//   - MCTS-Solver with proven win/loss/draw propagation and root mate-in-1/mate-in-2 checks
+//   - Policy temperature scaling and adaptive simulation budgets
+//   - Zero-copy PyArrow UTF-8 buffer parsing (cf_parse_eval_arrow, cf_parse_puzzle_arrow)
 //
-// Compile on Linux (Colab A100):
-//   g++ -O3 -march=native -fopenmp -shared -fPIC -std=c++17 chess_fast_v9.cpp -o libchess_fast_v9.so
-// Compile on Windows (MinGW64):
-//   g++ -O3 -march=native -fopenmp -shared -std=c++17 chess_fast_v9.cpp -o chess_fast_v9.dll
+// Build (Linux / macOS):
+//   g++ -O3 -march=native -fopenmp -shared -fPIC -std=c++17 cpp/chess_fast_v9.cpp -o libchess_fast_v9.so
+// Build (Windows, MinGW64):
+//   g++ -O3 -march=native -fopenmp -shared -std=c++17 cpp/chess_fast_v9.cpp -o chess_fast_v9.dll -static-libgcc -static-libstdc++
 
 #include <algorithm>
 #include <array>

@@ -1,10 +1,10 @@
 """
-Local RTX 5050 Arena for Bot 2 v9 FINAL BOSS (207.8M LC0 BT4 EMA + C++17 MCTS-Solver).
+Local GPU evaluation harness for the v9 LC0-BT4 model + C++17 MCTS-Solver.
 
 Modes:
-  1. --mode bench  : Quick 3-move RTX 5050 speed calibration
-  2. --mode elo    : Multi-opening Stockfish 19 gauntlet + Exact MLE Elo & 95% CI
-  3. --mode llm    : Color-swapped matches vs Claude Opus 5.5 (High) & Gemini 4 Neon (High)
+  1. --mode bench  : Quick 3-move latency calibration
+  2. --mode elo    : Multi-opening Stockfish gauntlet with MLE Elo & 95% CI
+  3. --mode llm    : Color-swapped matches against CLI LLM opponents
 """
 from __future__ import annotations
 
@@ -113,7 +113,10 @@ class LC0BT4FullNet(nn.Module):
 
 # ============================ C++17 v9 ENGINE BINDING ============================
 def load_cpp_engine():
-    dll = HERE / ("chess_fast_v9.dll" if os.name == "nt" else "libchess_fast_v9.so")
+    lib_name = "chess_fast_v9.dll" if os.name == "nt" else "libchess_fast_v9.so"
+    dll = HERE / lib_name
+    if not dll.exists():
+        dll = HERE / "cpp" / lib_name
     cf = ctypes.CDLL(str(dll))
     cf.cf_init.argtypes = []
     cf.cf_encode_fen_18ch.argtypes = [ctypes.c_char_p, ctypes.POINTER(ctypes.c_uint8), ctypes.POINTER(ctypes.c_uint64)]
@@ -483,7 +486,7 @@ def run_llm_showdown(bot: LocalBossBot, models: list[tuple[str, str, str]], game
         m_idx, (label, backend, model_id) = idx_and_pair
         sf = chess.engine.SimpleEngine.popen_uci(sf_path)
         searcher = bot.make_independent_searcher(seed=100 + m_idx)
-        print(f"\n[START] {label} ({model_id}) vs Bot 2 v9 FINAL BOSS ({games_per_model} color-swapped games)", flush=True)
+        print(f"\n[START] {label} ({model_id}) vs LC0-BT4 v9 ({games_per_model} color-swapped games)", flush=True)
         w = d = l = 0
         games_log = []
         llm_first_try_ok = 0
@@ -548,8 +551,8 @@ def run_llm_showdown(bot: LocalBossBot, models: list[tuple[str, str, str]], game
                         boss_wpl_list.append(max(0.0, wp_before - wp_after))
 
                 pgn_game = chess.pgn.Game()
-                pgn_game.headers["White"] = label if llm_white else "Bot 2 v9 FINAL BOSS"
-                pgn_game.headers["Black"] = "Bot 2 v9 FINAL BOSS" if llm_white else label
+                pgn_game.headers["White"] = label if llm_white else "LC0-BT4 v9"
+                pgn_game.headers["Black"] = "LC0-BT4 v9" if llm_white else label
                 node = pgn_game
                 tmp_b = chess.Board()
                 for sm in san_hist:
@@ -558,7 +561,7 @@ def run_llm_showdown(bot: LocalBossBot, models: list[tuple[str, str, str]], game
                     tmp_b.push(mv_p)
 
                 if forfeit_reason:
-                    winner_str = "Bot 2 v9 FINAL BOSS (illegal-move forfeit)"
+                    winner_str = "LC0-BT4 v9 (illegal-move forfeit)"
                     l += 1
                     pgn_game.headers["Result"] = "0-1" if llm_white else "1-0"
                 else:
@@ -572,7 +575,7 @@ def run_llm_showdown(bot: LocalBossBot, models: list[tuple[str, str, str]], game
                         w += 1
                         pgn_game.headers["Result"] = "1-0" if llm_white else "0-1"
                     else:
-                        winner_str = f"Bot 2 v9 FINAL BOSS ({out.termination.name})"
+                        winner_str = f"LC0-BT4 v9 ({out.termination.name})"
                         l += 1
                         pgn_game.headers["Result"] = "0-1" if llm_white else "1-0"
 
@@ -611,7 +614,7 @@ def run_llm_showdown(bot: LocalBossBot, models: list[tuple[str, str, str]], game
     out_p.write_text(json.dumps(all_reports, indent=2), encoding="utf-8")
     print("\n=== LLM SHOWDOWN SUMMARY ===", flush=True)
     for lbl, r in all_reports.items():
-        print(f"  Bot 2 v9 FINAL BOSS vs {lbl}: Boss W={r['boss_score']['W']} D={r['boss_score']['D']} L={r['boss_score']['L']} | "
+        print(f"  LC0-BT4 v9 vs {lbl}: Engine W={r['boss_score']['W']} D={r['boss_score']['D']} L={r['boss_score']['L']} | "
               f"LLM 1st-try legality={r['llm_first_try_legality_pct']}% | LLM mean wpl={r['llm_mean_win_prob_loss']} vs Boss mean wpl={r['boss_mean_win_prob_loss']}", flush=True)
     return all_reports
 
@@ -628,7 +631,7 @@ def main():
 
     ckpt = HERE / "bot2_v9_boss_195m_ema_best.pt"
     assert ckpt.exists(), f"Missing checkpoint: {ckpt}"
-    print(f"Loading v9 FINAL BOSS ({ckpt.name}) on {'CUDA: ' + torch.cuda.get_device_name(0) if torch.cuda.is_available() else 'CPU'}...", flush=True)
+    print(f"Loading LC0-BT4 v9 ({ckpt.name}) on {'CUDA: ' + torch.cuda.get_device_name(0) if torch.cuda.is_available() else 'CPU'}...", flush=True)
     bot = LocalBossBot(ckpt, min_sims=args.min_sims, max_sims=args.max_sims, batch_size=args.batch_size)
 
     try:

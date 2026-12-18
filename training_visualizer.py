@@ -12,7 +12,7 @@ Tabs
               -> v3 A100 LC0 Chess Transformer + Smolgen + MCTS
               -> v4 A100 LC0 Transformer + 4M data + DAgger + Pro MCTS 2400 sims
               -> v8 A100 207.8M LC0 BT4 + C++17 bitboard/MCTS 8000 sims + self-play RL
-              -> v9 A100 FINAL BOSS: 207.8M LC0 BT4 EMA + MultiPV DAgger + MCTS-Solver + Syzygy
+              -> v9 A100: 207.8M LC0 BT4 EMA + MultiPV DAgger + MCTS-Solver + Syzygy
        Bot 1: Qwen3-1.7B T4 runs -> Qwen3-14B A100 v1 -> Qwen3-14B A100 v2
      plus an interactive Stockfish ladder (score % or W/D/L): UCI_Elo rungs and,
      separately, non-Elo opponents (Skill 0 / Unlimited 50 ms / EqualNodes).
@@ -58,6 +58,12 @@ from pathlib import Path
 import numpy as np
 
 HERE = Path(__file__).resolve().parent
+METRICS_DIR = HERE / "metrics"
+
+
+def _metrics_path(filename: str) -> Path:
+    p = METRICS_DIR / filename
+    return p if p.exists() else HERE / filename
 
 # --------------------------------------------------------------------------- #
 # Run registries. Only display order, colour slot and a short run tag live here;
@@ -80,7 +86,7 @@ BOT2_REGISTRY = [
     {"key": "v8", "file": "bot2_v8_cpp_195m_a100_metrics.json", "gpu": "A100", "slot": 1,
      "arch": "LC0 BT4 · 15L × 1024d × 16H · C++17 bitboard + 8000-sim C++ MCTS · 4 self-play RL gens",
      "notebook": "bot2_alphazero_v8_cpp_a100.ipynb"},
-    {"key": "v9", "file": "bot2_v9_final_boss_195m_metrics.json", "gpu": "A100", "slot": 0, "title": "v9 FINAL BOSS",
+    {"key": "v9", "file": "bot2_v9_final_boss_195m_metrics.json", "gpu": "A100", "slot": 0, "title": "v9 (LC0 BT4)",
      "arch": "LC0 BT4 EMA · 20M depth-25+ positions · 5× Brier · MultiPV=3 DAgger · C++17 MCTS-Solver 14K–24K · Syzygy WDL/DTZ",
      "notebook": "bot2_alphazero_v9_final_boss_a100.ipynb"},
 ]
@@ -150,7 +156,7 @@ def _num(v):
 # Bot 2: real GPU runs
 # --------------------------------------------------------------------------- #
 def load_bot2_run(spec: dict) -> dict:
-    path = HERE / spec["file"]
+    path = _metrics_path(spec["file"])
     raw = json.loads(path.read_text(encoding="utf-8"))
     hist_key, x_field, x_name = next(((k, xf, xn) for k, xf, xn in HIST_SOURCES if raw.get(k)), ("history", "epoch", "Epoch"))
     hist = sorted((dict(h, x=h.get(x_field)) for h in raw.get(hist_key) or []), key=lambda h: h.get("x") or 0)
@@ -304,7 +310,7 @@ def _pick(row: dict, key: str):
 
 
 def load_bot1_run(spec: dict) -> dict:
-    path = HERE / spec["file"]
+    path = _metrics_path(spec["file"])
     raw = json.loads(path.read_text(encoding="utf-8"))
     rows = raw if isinstance(raw, list) else raw.get("steps", [])
     meta = raw if isinstance(raw, dict) else {}
@@ -518,7 +524,7 @@ def render_html(payload: dict) -> str:
 
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("--out", type=Path, default=HERE / "training_dashboard.html")
+    ap.add_argument("--out", type=Path, default=HERE / "docs" / "training_dashboard.html")
     ap.add_argument("--skip-local-mlp", action="store_true", help="omit the optional local CPU MLP starter tab")
     ap.add_argument("--games", type=int, default=60, help="local MLP: synthetic games (train_decision_bot default: 60)")
     ap.add_argument("--epochs", type=int, default=25, help="local MLP: max epochs (train_decision_bot default: 25)")
@@ -530,7 +536,7 @@ def main(argv=None) -> int:
     bot2_runs = []
     n_pass = n_info = n_fail = 0
     for spec in BOT2_REGISTRY:
-        if not (HERE / spec["file"]).exists():
+        if not _metrics_path(spec["file"]).exists():
             missing.append(spec["file"])
             print(f"[Bot 2] {spec['key']}: {spec['file']} not found -> skipped (not imputed)")
             continue
@@ -550,7 +556,7 @@ def main(argv=None) -> int:
 
     bot1_runs = []
     for spec in BOT1_REGISTRY:
-        if not (HERE / spec["file"]).exists():
+        if not _metrics_path(spec["file"]).exists():
             missing.append(spec["file"])
             print(f"[Bot 1] {spec['key']}: {spec['file']} not found -> skipped")
             continue
